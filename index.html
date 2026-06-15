@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คลังความรู้: องค์ประกอบของคอมพิวเตอร์</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2><i class="fas fa-graduation-cap"></i> คอมพิวเตอร์</h2>
+        <ul>
+            <li><a onclick="switchTab('home')" id="menu-home" class="active"><i class="fas fa-house"></i> หน้าแรก</a></li>
+            <li><a onclick="switchTab('cpu')" id="menu-cpu"><i class="fas fa-microchip"></i> CPU</a></li>
+            <li><a onclick="switchTab('ram')" id="menu-ram"><i class="fas fa-memory"></i> RAM</a></li>
+            <li><a onclick="switchTab('storage')" id="menu-storage"><i class="fas fa-hard-drive"></i> Storage</a></li>
+            <li><a onclick="switchTab('output')" id="menu-output"><i class="fas fa-desktop"></i> อุปกรณ์แสดงผล</a></li>
+            <li><a onclick="switchTab('input')" id="menu-input"><i class="fas fa-keyboard"></i> อุปกรณ์รับข้อมูล</a></li>
+            <li><a onclick="switchTab('network')" id="menu-network"><i class="fas fa-network-wired"></i> ระบบเครือข่าย</a></li>
+            <li><a onclick="switchTab('quiz')" id="menu-quiz"><i class="fas fa-book"></i> แบบทดสอบ</a></li>
+            <li><a onclick="switchTab('author')" id="menu-author"><i class="fas fa-address-card"></i> ผู้จัดทำ</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        
+        <div id="home" class="tab-content active">
+            <h1>วิชาองค์ประกอบของคอมพิวเตอร์</h1>
+            <div class="welcome-banner">
+                <h2><i class="fas fa-star"></i> ยินดีต้อนรับเข้าสู่บทเรียนออนไลน์ยุคใหม่</h2>
+                <p>คอมพิวเตอร์ไม่ได้เป็นเพียงแค่เครื่องมือ แต่เป็นระบบที่ทำงานประสานกันอย่างซับซ้อนระหว่างฮาร์ดแวร์และซอฟต์แวร์ บทเรียนนี้ได้รับการออกแบบมาเพื่อให้คุณเข้าใจโครงสร้างทางสถาปัตยกรรมภายในและเทคโนโลยีฮาร์ดแวร์ล่าสุดอย่างละเอียด</p>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Computer Mainboard" class="content-img">
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-bolt"></i>
+                    <h4>ประมวลผล</h4>
+                    <p>รวดเร็วด้วยสถาปัตยกรรม CPU แบบ Multi-core</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-database"></i>
+                    <h4>จัดเก็บ</h4>
+                    <p>ปลอดภัยและเข้าถึงข้อมูลด้วยความเร็วระดับสเตอริโอ</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-globe"></i>
+                    <h4>เชื่อมต่อ</h4>
+                    <p>ไร้ขีดจำกัดผ่านระบบเครือข่ายความเร็วสูง</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="cpu" class="tab-content">
+            <h1>Central Processing Unit (CPU)</h1>
+            <div class="card">
+                <h3><i class="fas fa-microchip"></i> หน่วยประมวลผลกลาง (สมองกลของระบบ)</h3>
+                
+                <img src="https://images.unsplash.com/photo-1591453089816-0fbb971b454c?auto=format&fit=crop&w=1200&q=80" alt="CPU Chip" class="content-img">
+
+                <p>CPU เปรียบเสมือนสมองของมนุษย์ มีหน้าที่หลักในการตีความคำสั่งจากซอฟต์แวร์และประมวลผลข้อมูลทางคณิตศาสตร์ ขีดความสามารถของคอมพิวเตอร์ส่วนใหญ่จะถูกกำหนดโดยความเร็วและโครงสร้างของชิปตัวนี้</p>
+                
+                <h4 style="margin-top: 20px; color: #1e293b;"><i class="fas fa-layer-group"></i> โครงสร้างภายในที่สำคัญ:</h4>
+                <ul class="info-list">
+                    <li><strong>ALU (Arithmetic Logic Unit):</strong> หน่วยคำนวณและตรรกะ รับผิดชอบด้านการคำนวณทางคณิตศาสตร์พื้นฐาน และการเปรียบเทียบทางตรรกศาสตร์</li>
+                    <li><strong>CU (Control Unit):</strong> หน่วยควบคุม ทำหน้าที่เสมือนผู้กำกับจราจรคอยดึงคำสั่ง ถอดรหัส และส่งสัญญาณควบคุมอุปกรณ์อื่นๆ</li>
+                    <li><strong>Registers & Cache:</strong> หน่วยความจำขนาดเล็กที่มีความเร็วสูงสุดในคอมพิวเตอร์ อยู่ชิดติดกับคอร์ประมวลผลเพื่อลดคอขวด</li>
+                </ul>
+                <div class="info-note">
+                    <strong>💡 เกร็ดความรู้เชิงลึก:</strong> ความเร็วของ CPU วัดเป็นกิกะเฮิรตซ์ (GHz) ซึ่งบ่งบอกถึงจำนวนรอบการทำงานต่อหนึ่งวินาที เช่น 3.5 GHz หมายถึงประมวลผลได้ 3,500 ล้านครั้งต่อวินาที!
+                </div>
+            </div>
+        </div>
+
+        <div id="ram" class="tab-content">
+            <h1>Random Access Memory (RAM)</h1>
+            <div class="card">
+                <h3><i class="fas fa-memory"></i> หน่วยความจำหลักแบบชั่วคราว</h3>
+                
+                <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=1200&q=80" alt="Computer RAM" class="content-img">
+
+                <p>RAM คือพื้นที่ทำงานหลักของคอมพิวเตอร์ ยิ่งมีความจุมาก คอมพิวเตอร์ก็ยิ่งสามารถเปิดโปรแกรมพร้อมกันได้มากขึ้นโดยที่เครื่องไม่หน่วง</p>
+                <ul class="info-list">
+                    <li><strong>หลักการทำงาน:</strong> เป็นหน่วยความจำประเภท <strong>Volatile Memory</strong> ซึ่งต้องการกระแสไฟฟ้าหล่อเลี้ยงอย่างต่อเนื่อง หากไฟดับหรือปิดเครื่อง ข้อมูลในนี้จะอันตรธานหายไปทันที</li>
+                    <li><strong>เทคโนโลยียุคปัจจุบัน:</strong> ปัจจุบันมาตรฐานได้ก้าวเข้าสู่ยุค <strong>DDR5</strong> ซึ่งมีความเร็วในการรับส่งข้อมูลสูงกว่ายุคก่อนหน้า และใช้พลังงานต่ำลงอย่างมาก</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="storage" class="tab-content">
+            <h1>หน่วยจัดเก็บข้อมูล (Storage)</h1>
+            <div class="card">
+                <h3><i class="fas fa-hard-drive"></i> คลังเก็บข้อมูลถาวร (Non-Volatile Storage)</h3>
+                
+                <img src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?auto=format&fit=crop&w=1200&q=80" alt="SSD and HDD" class="content-img">
+
+                <p>ทำหน้าที่บันทึกข้อมูลทุกอย่างที่ต้องการให้อยู่ถาวร เช่น ระบบปฏิบัติการ Windows/macOS, เกม, รูปภาพ และภาพยนตร์</p>
+                
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>คุณสมบัติ</th>
+                            <th>SSD (Solid State Drive)</th>
+                            <th>HDD (Hard Disk Drive)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>กลไกการทำงาน</strong></td>
+                            <td>ชิปวงจรรวมอิเล็กทรอนิกส์ (Flash Memory)</td>
+                            <td>จานแม่เหล็กหมุนด้วยความเร็วสูง + หัวอ่าน</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ความเร็วเฉลี่ย</strong></td>
+                            <td>เร็วสูงมาก (500 - 7,000+ MB/s)</td>
+                            <td>ช้า-ปานกลาง (80 - 160 MB/s)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ความทนทาน</strong></td>
+                            <td>สูง ไม่มีชิ้นส่วนเคลื่อนไหว ทนแรงกระแทก</td>
+                            <td>ต่ำ เสี่ยงหัวอ่านพังหากตกหรือสะเทือน</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="output" class="tab-content">
+            <h1>อุปกรณ์แสดงผล (Output Devices)</h1>
+            <div class="card">
+                <h3><i class="fas fa-desktop"></i> การถ่ายทอดข้อมูลจากระบบสู่ผู้ใช้งาน</h3>
+                
+                <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80" alt="Computer Monitor" class="content-img">
+
+                <p>ทำหน้าที่นำผลลัพธ์ที่คอมพิวเตอร์คำนวณเสร็จแล้ว แปลงกลับมาเป็นรูปแบบอนาล็อกที่มนุษย์สามารถเข้าใจได้ผ่านประสาทสัมผัส เช่น จอภาพ (Monitor), เครื่องพิมพ์ (Printer) และลำโพง</p>
+            </div>
+        </div>
+
+        <div id="input" class="tab-content">
+            <h1>อุปกรณ์รับข้อมูล (Input Devices)</h1>
+            <div class="card">
+                <h3><i class="fas fa-keyboard"></i> หน้าต่างสื่อสารและสั่งการระบบ</h3>
+                
+                <img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1200&q=80" alt="Mechanical Keyboard" class="content-img">
+
+                <p>ทำหน้าที่รับข้อมูลจากโลกภายนอก ไม่ว่าจะเป็นการกดแป้นพิมพ์ การขยับเมาส์ หรือเสียง แล้วแปลงเป็นรหัสสัญญาณไฟฟ้าดิจิทัลส่งให้ CPU ประมวลผลต่อไป</p>
+            </div>
+        </div>
+
+        <div id="network" class="tab-content">
+            <h1>ระบบเครือข่าย (Computer Network)</h1>
+            <div class="card">
+                <h3><i class="fas fa-network-wired"></i> สายใยการสื่อสารไร้พรมแดน</h3>
+                
+                <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80" alt="Server Network Lan" class="content-img">
+
+                <p>เครือข่ายคอมพิวเตอร์เกิดขึ้นจากการนำคอมพิวเตอร์มาเชื่อมต่อกันเพื่อแบ่งปันข้อมูลและทรัพยากร เช่น ระบบอินเทอร์เน็ต และระบบเครือข่ายภายในองค์กร (LAN)</p>
+            </div>
+        </div>
+
+        <div id="quiz" class="tab-content">
+            <h1>แบบทดสอบวัดความรู้</h1>
+            <div class="card">
+                <h3><i class="fas fa-pen-to-square"></i> ลองทำแบบทดสอบ (คลิกดูเฉลย)</h3>
+                <p class="quiz-question"><strong>โจทย์ข้อที่ 1:</strong> หากต้องการคอมพิวเตอร์ที่เปิดเครื่องเร็วและเปิดโปรแกรมได้ทันใจ ควรเลือกอัปเกรดฮาร์ดแวร์ชิ้นใดเป็นอันดับแรก?</p>
+                
+                <div class="quiz-options">
+                    <button class="option-btn" onclick="checkAnswer(this, false)">ก. เปลี่ยนจอภาพให้ใหญ่ขึ้น</button>
+                    <button class="option-btn" onclick="checkAnswer(this, true)">ข. เปลี่ยนจาก HDD เป็น SSD</button>
+                    <button class="option-btn" onclick="checkAnswer(this, false)">ค. ซื้อเคสคอมพิวเตอร์ใหม่</button>
+                </div>
+                <div class="answer-feedback" id="feedback"></div>
+            </div>
+        </div>
+
+        <div id="author" class="tab-content">
+            <h1>ข้อมูลผู้จัดทำ</h1>
+            <div class="card">
+                <div class="profile-container">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&h=300&q=80" alt="Author Profile" class="profile-avatar-img">
+                    <div class="profile-details">
+                        <h3>นายวรเมธ อินรีย์</h3>
+                        <p><strong>ตำแหน่ง:</strong> ผู้พัฒนาสื่อการเรียนรู้ออนไลน์ (Developer)</p>
+                        <p><strong>สาขาวิชา:</strong> วิทยาการคอมพิวเตอร์ / เทคโนโลยีสารสนเทศ</p>
+                        <p style="margin-top: 10px; color: #64748b;">"มุ่งมั่นพัฒนาเว็บไซต์เพื่อยกระดับการศึกษาไทยให้เข้าสู่ยุคดิจิทัลอย่างยั่งยืน"</p>
+                        
+                        <div class="social-links">
+                            <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
